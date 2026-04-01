@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTF Stéganoob</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔒 CTF Stéganoob 🔒</h1>
+            <p class="subtitle">Trouvez tous les flags cachés!</p>
+        </header>
+
+        <main>
+            <div id="challenges-container" class="challenges-grid">
+                <!-- Les challenges seront chargés dynamiquement ici -->
+            </div>
+        </main>
+
+        <footer>
+            <p>Bonne chance! 🎯</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
